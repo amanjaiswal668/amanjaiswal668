@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/amanjaiswal159" target="blank"><img src="https://img.shields.io/twitter/follow/amanjaiswal159?logo=twitter&style=for-the-badge" alt="amanjaiswal159" /></a> </p>
 
-- ### 🌱 Currently Learning
+- ## 🌱 Currently Learning
   
 - AI-Assisted Software Engineering & AI Development Workflows
   
@@ -16,6 +16,7 @@
 - Cloud Architecture & DevSecOps
 
 - Engineering Leadership & Technical Strategy
+
 
 - 💬 Ask me about **Java, Springboot, Python, Node.js, MySQL**
 
